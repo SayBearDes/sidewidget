@@ -1,0 +1,92 @@
+{
+ "updated": "2026-12-06T00:14:13.137Z",
+ "awwwards": [
+  {
+   "title": "Prägen Hätlen",
+   "url": "https://www.awwwards.com/sites/pragen-hatlen",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ac3b787ab684100820740.jpg",
+   "meta": "Site of the Day · Nov 27, 2026"
+  },
+  {
+   "title": "Ethiack",
+   "url": "https://www.awwwards.com/sites/ethiack",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad621912bf6a571443881.jpg",
+   "meta": "Honorable Mention · Nov 05, 2026"
+  },
+  {
+   "title": "Continuance",
+   "url": "https://www.awwwards.com/sites/continuance",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ae3676fd84ea033783765.jpg",
+   "meta": "Honorable Mention · Nov 05, 2026"
+  }
+ ],
+ "behance": [
+  {
+   "title": "Liquid Characters | Black & Blue",
+   "url": "https://www.behance.net/gallery/259341963/Liquid-Characters-Black-Blue",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/f5770e259341963.Y3JvcCwyODAwLDIxOTAsMCw4ODc.jpg",
+   "meta": "Curated"
+  },
+  {
+   "title": "Tabbbb",
+   "url": "https://www.behance.net/gallery/257327455/Tabbbb",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/9bc9d3257327455.Y3JvcCwyNDcyLDE5MzQsMTUzLDEyOA.png",
+   "meta": "Curated"
+  },
+  {
+   "title": "Seasoned Directors",
+   "url": "https://www.behance.net/gallery/259027993/Seasoned-Directors",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/3bd3f0259027993.Y3JvcCwxMTIyLDg3OCwxNjMsMA.jpg",
+   "meta": "Curated"
+  }
+ ],
+ "producthunt": [
+  {
+   "title": "Clipjack",
+   "text": "Turn GTA VI streams into clips people replay",
+   "url": "https://www.producthunt.com/products/clipjack",
+   "image": "https://ph-files.imgix.net/6b5722fc-9e8d-497f-89a3-b39993cf068a.png?auto=format",
+   "meta": "▲ 214"
+  },
+  {
+   "title": "Wispr Flow Canto-2",
+   "text": "Wispr Flow's new speech model, 10x bigger than Canto-1",
+   "url": "https://www.producthunt.com/products/wisprflow",
+   "image": "https://ph-files.imgix.net/b9828033-99aa-4122-8591-d44f1022bb97.jpeg?auto=format",
+   "meta": "▲ 195"
+  },
+  {
+   "title": "Notion Notetaker",
+   "text": "Meeting memory for you, your team and your AI agents",
+   "url": "https://www.producthunt.com/products/notion",
+   "image": "https://ph-files.imgix.net/8f957b7a-18b9-4d2f-96d0-80e0cd375b08.svg?auto=format",
+   "meta": "▲ 177"
+  }
+ ],
+ "news": [
+  {
+   "title": "UX Research Cheat Sheet",
+   "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
+   "text": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+   "image": "https://media.nngroup.com/media/articles/opengraph_images/UXResearchCheatSheet_Social-Media-Posts_2021-03.png",
+   "meta": "NN/g",
+   "date": "2026-12-04T18:00:00.000Z"
+  },
+  {
+   "title": "Design Systems 101",
+   "url": "https://www.nngroup.com/articles/design-systems-101/",
+   "text": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across…",
+   "image": "https://media.nngroup.com/media/articles/opengraph_images/Design-Systems-101_Social-Medial-Posts_2021-92.png",
+   "meta": "NN/g",
+   "date": "2026-12-04T18:00:00.000Z"
+  },
+  {
+   "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
+   "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
+   "text": "Intuition was always treated as the second-best kind of knowing. Now AI is learning it from itself.",
+   "image": "https://miro.medium.com/v2/resize:fit:1200/0*JQai2itbxtS2B_i4.png",
+   "meta": "Sidebar",
+   "date": "2026-12-04T05:05:00.000Z"
+  }
+ ]
+}
