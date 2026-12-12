@@ -1,0 +1,92 @@
+{
+ "updated": "2026-12-12T05:57:16.110Z",
+ "awwwards": [
+  {
+   "title": "Prägen Hätlen",
+   "url": "https://www.awwwards.com/sites/pragen-hatlen",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ac3b787ab684100820740.jpg",
+   "meta": "Site of the Day · Nov 27, 2026"
+  },
+  {
+   "title": "Ethiack",
+   "url": "https://www.awwwards.com/sites/ethiack",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad621912bf6a571443881.jpg",
+   "meta": "Honorable Mention · Nov 05, 2026"
+  },
+  {
+   "title": "Continuance",
+   "url": "https://www.awwwards.com/sites/continuance",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ae3676fd84ea033783765.jpg",
+   "meta": "Honorable Mention · Nov 05, 2026"
+  }
+ ],
+ "behance": [
+  {
+   "title": "Mercedes AMG - Vice City",
+   "url": "https://www.behance.net/gallery/259378419/Mercedes-AMG-Vice-City",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/c9d458259378419.Y3JvcCwzNTA4LDI3NDMsMCw3OTA.jpg",
+   "meta": "Curated"
+  },
+  {
+   "title": "Ticino Park",
+   "url": "https://www.behance.net/gallery/259594669/Ticino-Park",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/7a3a06259594669.Y3JvcCw1NzI3LDQ0ODAsNjM3LDA.jpg",
+   "meta": "Curated"
+  },
+  {
+   "title": "Detourists. Traveling mice.",
+   "url": "https://www.behance.net/gallery/259767277/Detourists-Traveling-mice",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/e0c8c6259767277.Y3JvcCw4MDgsNjMyLDAsMA.jpg",
+   "meta": "Curated"
+  }
+ ],
+ "producthunt": [
+  {
+   "title": "Claude Duet",
+   "text": "Proactive AI agent for work",
+   "url": "https://www.producthunt.com/products/claude",
+   "image": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
+   "meta": "▲ 324"
+  },
+  {
+   "title": "Altertable.ai",
+   "text": "The agentic platform that puts your company data to work",
+   "url": "https://www.producthunt.com/products/altertable",
+   "image": "https://ph-files.imgix.net/2b80dae2-e86d-42d2-b3d4-3c1207edf4e1.jpeg?auto=format",
+   "meta": "▲ 323"
+  },
+  {
+   "title": "Nico",
+   "text": "AI desktop buddy. Share your screen, talk about anything.",
+   "url": "https://www.producthunt.com/products/nico-2",
+   "image": "https://ph-files.imgix.net/4e47864c-c21b-4011-9105-d27bf0435362.png?auto=format",
+   "meta": "▲ 293"
+  }
+ ],
+ "news": [
+  {
+   "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+   "url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+   "text": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
+   "image": "https://media.nngroup.com/media/articles/opengraph_images/Ai-for-UX_Social.png",
+   "meta": "NN/g",
+   "date": "2026-12-11T18:00:00.000Z"
+  },
+  {
+   "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+   "url": "https://www.nngroup.com/articles/top-guides-2026/",
+   "text": "The study guides and glossaries that were most popular in 2026",
+   "image": "https://media.nngroup.com/media/articles/opengraph_images/Glossaries_2026_sfPaCy6.png",
+   "meta": "NN/g",
+   "date": "2026-12-11T18:00:00.000Z"
+  },
+  {
+   "title": "Watching users is how you make products better",
+   "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
+   "text": "While execs pursue their dreams of AI riches, I doubt they’re going to spend time on boring details like confirming their apps meet real needs.",
+   "image": "https://jan.miksovsky.com/previews/2026/11-23-observing-users.png",
+   "meta": "Sidebar",
+   "date": "2026-12-11T09:48:11.000Z"
+  }
+ ]
+}
