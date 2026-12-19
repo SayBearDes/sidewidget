@@ -1,0 +1,92 @@
+{
+ "updated": "2026-12-19T21:28:19.914Z",
+ "awwwards": [
+  {
+   "title": "Prägen Hätlen",
+   "url": "https://www.awwwards.com/sites/pragen-hatlen",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ac3b787ab684100820740.jpg",
+   "meta": "Site of the Day · Nov 27, 2026"
+  },
+  {
+   "title": "Ethiack",
+   "url": "https://www.awwwards.com/sites/ethiack",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad621912bf6a571443881.jpg",
+   "meta": "Honorable Mention · Nov 05, 2026"
+  },
+  {
+   "title": "Continuance",
+   "url": "https://www.awwwards.com/sites/continuance",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ae3676fd84ea033783765.jpg",
+   "meta": "Honorable Mention · Nov 05, 2026"
+  }
+ ],
+ "behance": [
+  {
+   "title": "Butterfree, Digital illustration",
+   "url": "https://www.behance.net/gallery/260159335/Butterfree-Digital-illustration",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/192dcd260159335.Y3JvcCwxNDAwLDEwOTUsMCwxNTk.png",
+   "meta": "Curated"
+  },
+  {
+   "title": "JML",
+   "url": "https://www.behance.net/gallery/260150903/JML",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/795033260150903.Y3JvcCw1MzI3LDQxNjcsNzI1LDA.jpg",
+   "meta": "Curated"
+  },
+  {
+   "title": "Day Tripper 2",
+   "url": "https://www.behance.net/gallery/259987795/Day-Tripper-2",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/0c4d54259987795.Y3JvcCwxNTAwLDExNzMsMCwyNjc.jpg",
+   "meta": "Curated"
+  }
+ ],
+ "producthunt": [
+  {
+   "title": "polystatus.dev",
+   "text": "A free status page for your site in seconds",
+   "url": "https://www.producthunt.com/products/polylane",
+   "image": "https://ph-files.imgix.net/launch-image-uploads/3c6c46b6-76cc-4deb-8908-c170072963d4/f2f1de3c1c47dd668beaf21ce904cef2f9c3769c0f184f6030509e2023bfe349.png?auto=format",
+   "meta": "▲ 178"
+  },
+  {
+   "title": "Botato",
+   "text": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+   "url": "https://www.producthunt.com/products/botato-2",
+   "image": "https://ph-files.imgix.net/6c45a949-1140-4cd3-8b49-0dedd99fe313.png?auto=format",
+   "meta": "▲ 144"
+  },
+  {
+   "title": "Helix GTM",
+   "text": "Each GTM task as an AI tool",
+   "url": "https://www.producthunt.com/products/helix-gtm",
+   "image": "https://ph-files.imgix.net/launch-image-uploads/3e9f88a4-23e0-485f-8d43-f0b4b5e8edd3/da722c6d4e61f2d03be227da50a9f7c963d4f8dfcb45c8bec7b97f6ad64e69ba.png?auto=format",
+   "meta": "▲ 134"
+  }
+ ],
+ "news": [
+  {
+   "title": "Top 10 UX Articles of 2026",
+   "url": "https://www.nngroup.com/articles/top-articles-2026/",
+   "text": "These 10 user-experience articles published in 2026 were the most popular at launch.",
+   "image": "https://media.nngroup.com/media/articles/opengraph_images/articlesopengraph_imagesTop_10_Articles_2026.png",
+   "meta": "NN/g",
+   "date": "2026-12-18T18:00:00.000Z"
+  },
+  {
+   "title": "How to lose a streak of loyal users",
+   "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+   "text": "What Duolingo reveals about the seductive promise of doing more with AI.",
+   "image": null,
+   "meta": "Sidebar",
+   "date": "2026-12-18T08:36:26.000Z"
+  },
+  {
+   "title": "26 lists that explain 2026",
+   "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+   "text": "NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form.",
+   "image": null,
+   "meta": "Sidebar",
+   "date": "2026-12-18T08:35:45.000Z"
+  }
+ ]
+}
