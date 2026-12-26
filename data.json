@@ -1,0 +1,92 @@
+{
+ "updated": "2026-12-26T17:44:18.831Z",
+ "awwwards": [
+  {
+   "title": "Prägen Hätlen",
+   "url": "https://www.awwwards.com/sites/pragen-hatlen",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ac3b787ab684100820740.jpg",
+   "meta": "Site of the Day · Nov 27, 2026"
+  },
+  {
+   "title": "Ethiack",
+   "url": "https://www.awwwards.com/sites/ethiack",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad621912bf6a571443881.jpg",
+   "meta": "Honorable Mention · Nov 05, 2026"
+  },
+  {
+   "title": "Continuance",
+   "url": "https://www.awwwards.com/sites/continuance",
+   "image": "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ae3676fd84ea033783765.jpg",
+   "meta": "Honorable Mention · Nov 05, 2026"
+  }
+ ],
+ "behance": [
+  {
+   "title": "The dreamy travel",
+   "url": "https://www.behance.net/gallery/260291675/The-dreamy-travel",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/a6b81a260291675.Y3JvcCwzMzA3LDI1ODYsMCw0NTg.jpeg",
+   "meta": "Curated"
+  },
+  {
+   "title": "Gustave",
+   "url": "https://www.behance.net/gallery/260118041/Gustave",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/36273a260118041.Y3JvcCwyMTAwLDE2NDIsMCw0OTM.png",
+   "meta": "Curated"
+  },
+  {
+   "title": "Olympics Winter Games 2026",
+   "url": "https://www.behance.net/gallery/256375491/Olympics-Winter-Games-2026",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/0a9515256375491.Y3JvcCwxNTMxLDExOTgsMzY3LDA.jpg",
+   "meta": "Curated"
+  }
+ ],
+ "producthunt": [
+  {
+   "title": "Google Flow Agent",
+   "text": "Make a 60-second video with voice and music in one chat",
+   "url": "https://www.producthunt.com/products/google-flow",
+   "image": "https://ph-files.imgix.net/6b7efd45-d1a6-43ae-82b9-841c6b14be30.png?auto=format",
+   "meta": "▲ 163"
+  },
+  {
+   "title": "Second Brain for AI 4.2",
+   "text": "One open-source memory for Claude, ChatGPT and Cursor",
+   "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+   "image": "https://ph-files.imgix.net/bc45e4cb-a640-46ee-901d-d5f1728d8ed1.gif?auto=format",
+   "meta": "▲ 156"
+  },
+  {
+   "title": "GPT-6.2 Cyber",
+   "text": "OpenAI's security model for exploits, patches and binaries",
+   "url": "https://www.producthunt.com/products/openai",
+   "image": "https://ph-files.imgix.net/ed17b936-26eb-4ebc-9937-1062383635c0.jpeg?auto=format",
+   "meta": "▲ 131"
+  }
+ ],
+ "news": [
+  {
+   "title": "Top 10 UX Videos of 2026",
+   "url": "https://www.nngroup.com/articles/top-videos-2026/",
+   "text": "The videos published in 2026 that were most popular at launch",
+   "image": "https://media.nngroup.com/media/articles/opengraph_images/Top_10_Videos2026.png",
+   "meta": "NN/g",
+   "date": "2026-12-25T18:00:00.000Z"
+  },
+  {
+   "title": "A language for nobody",
+   "url": "https://sidebar.io/out/50275?ref=rss",
+   "text": "Agents now fork Rust's compiler and build whole languages for other agents, raising the question of what happens to human language.",
+   "image": "https://lucumr.pocoo.org/social/2026-12-13-a-language-for-nobody-social.png",
+   "meta": "Sidebar",
+   "date": "2026-12-24T05:01:00.000Z"
+  },
+  {
+   "title": "Nocamera: a MacBook that sees color through its screen",
+   "url": "https://sidebar.io/out/50276?ref=rss",
+   "text": "Hold anything against a MacBook's screen and nocamera tells you its color, read by the light sensor beside the camera. The camera stays off. Free and…",
+   "image": null,
+   "meta": "Sidebar",
+   "date": "2026-12-24T05:01:00.000Z"
+  }
+ ]
+}
