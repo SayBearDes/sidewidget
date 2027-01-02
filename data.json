@@ -1,0 +1,73 @@
+{
+ "updated": "2027-01-02T06:44:37.040Z",
+ "awwwards": [],
+ "behance": [
+  {
+   "title": "Contours of Silence",
+   "url": "https://www.behance.net/gallery/260680313/Contours-of-Silence",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/07a375260680313.Y3JvcCwxNzA0LDEzMzMsMTQ3LDA.jpg",
+   "meta": "Curated"
+  },
+  {
+   "title": "Illustration Collection No.18",
+   "url": "https://www.behance.net/gallery/260108097/Illustration-Collection-No18",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/323599260108097.Y3JvcCwzMDAwLDIzNDYsMCw0MDg.jpg",
+   "meta": "Curated"
+  },
+  {
+   "title": "Emondo BRANDING & PACKAGING",
+   "url": "https://www.behance.net/gallery/260720413/Emondo-BRANDING-PACKAGING",
+   "image": "https://mir-s3-cdn-cf.behance.net/projects/808/61d1d5260720413.Y3JvcCwyODgwLDIyNTIsMCwzMTM.jpg",
+   "meta": "Curated"
+  }
+ ],
+ "producthunt": [
+  {
+   "title": "Skope",
+   "text": "Give your AI agent taste in design",
+   "url": "https://www.producthunt.com/products/skope-4",
+   "image": "https://ph-files.imgix.net/launch-image-uploads/a3126891-b52a-4571-b1d6-a68cc9fa7ed5/01397cc23f2bb00a7bf3180e7de036a9fd1cb438d758827cbd2f3ab030741306.png?auto=format",
+   "meta": "▲ 247"
+  },
+  {
+   "title": "Claude Live Translation",
+   "text": "Turn one phone into a two-way voice translator",
+   "url": "https://www.producthunt.com/products/claude",
+   "image": "https://ph-files.imgix.net/4db03f24-f712-4d64-9ec6-d2fd5b42485f.png?auto=format",
+   "meta": "▲ 204"
+  },
+  {
+   "title": "Metal",
+   "text": "Run coding agents in parallel on your Mac",
+   "url": "https://www.producthunt.com/products/metal-3",
+   "image": "https://ph-files.imgix.net/launch-image-uploads/66a8160b-23d9-4b7b-bb83-252586d6fdf5/478cafe7aab43ab8e10e4f09e21802daab8ab324b64730ed4ca7803029fca0b2.png?auto=format",
+   "meta": "▲ 150"
+  }
+ ],
+ "news": [
+  {
+   "title": "UX Quiz: 2026 Year in Review",
+   "url": "https://www.nngroup.com/articles/ux-quiz/",
+   "text": "Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year.",
+   "image": "https://media.nngroup.com/media/articles/opengraph_images/Course_Cards-1_b4s7qAE.png",
+   "meta": "NN/g",
+   "date": "2027-01-01T18:00:00.000Z"
+  },
+  {
+   "title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+   "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+   "text": "Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get…",
+   "image": "http://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png",
+   "meta": "Smashing Magazine",
+   "date": "2026-12-31T09:00:00.000Z"
+  },
+  {
+   "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+   "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+   "text": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key…",
+   "image": "http://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg",
+   "meta": "Smashing Magazine",
+   "date": "2026-12-29T10:00:00.000Z"
+  }
+ ]
+}
